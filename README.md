@@ -1,6 +1,5 @@
 # personal_page
 
-<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
